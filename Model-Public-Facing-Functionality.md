@@ -1,3 +1,5 @@
+Documentation by Paul
+
 Buckets.switchBucket - when a review is submitted this will switch the bucket category from "wishlist" to "beenlist"
 
 Buckets.getBucketByUserId - this will retrieve the user's bucket ie everything on both wishlist and beenlist
