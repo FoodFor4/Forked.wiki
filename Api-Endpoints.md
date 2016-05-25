@@ -1,4 +1,4 @@
-```GET /yelp_api/```
+```GET /yelp-api/```
   Serverside Yelp API wrapper.
   
   * [Yelp API Docs](https://www.yelp.com/developers/documentation/v2/overview)
