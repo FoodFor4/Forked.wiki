@@ -1,3 +1,7 @@
+```GET /yelp_api/
+  Serverside Yelp API wrapper.
+  (Yelp API Docs)[https://www.yelp.com/developers/documentation/v2/overview]
+
 ```GET /auth/facebook```
   Facebook Authenticator
 
