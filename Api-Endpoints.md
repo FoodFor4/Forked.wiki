@@ -18,3 +18,18 @@
     restaurant_name
     restaurant_location
     ```
+
+```GET /reviews/```
+  Parameters
+    ```
+    user_id
+    restaurant_id
+    ```
+
+```POST /reviews/```
+  Parameters
+    ```
+    restaurant_id
+    review_text
+    review_rating
+    ```
