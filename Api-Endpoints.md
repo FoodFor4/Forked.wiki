@@ -7,8 +7,8 @@
 ```GET /restaurants/```
   Parameters
     ```
-    userid?
-    facebookid?
+    user_id?
+    facebook_id?
     ```
 
 ```POST /restaurants/```
