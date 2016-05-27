@@ -27,8 +27,7 @@ Expects parameters
 ```GET /restaurants/```
   Parameters
     ```
-    user_id?
-    facebook_id?
+    rest_id
     ```
 
 ```GET /restaurants/all/```
