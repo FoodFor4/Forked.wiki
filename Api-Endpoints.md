@@ -4,11 +4,25 @@
   * [Yelp API Docs](https://www.yelp.com/developers/documentation/v2/overview)
   * We support ```term``` and ```location``` currently.
 
+###DEPRECATED
+
 ```GET /auth/facebook```
   Facebook Authenticator
 
 ```GET /auth/facebook/authed```
   Facebook Callback
+
+### IN USE
+
+```POST /auth/login```
+Local login strategy
+Expects parameters
+```username password```
+
+```POST /auth/signup```
+Local signup strategy
+Expects parameters
+```username password```
 
 ```GET /restaurants/```
   Parameters
