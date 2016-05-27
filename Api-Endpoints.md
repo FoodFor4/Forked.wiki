@@ -31,6 +31,9 @@ Expects parameters
     facebook_id?
     ```
 
+```GET /restaurants/all/```
+  Expects sessionToken to be set
+
 ```POST /restaurants/```
   Parameters
     ```
